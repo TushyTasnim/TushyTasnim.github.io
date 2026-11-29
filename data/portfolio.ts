@@ -327,7 +327,6 @@ export const skills: SkillGroup[] = [
 export const nav = [
   { href: "#about", label: "About" },
   { href: "#education", label: "Education" },
-  { href: "#certificates", label: "Certificates" },
   { href: "#research", label: "Research" },
   { href: "#ongoing-research", label: "Ongoing" },
   { href: "#experience", label: "Experience" },
@@ -335,6 +334,7 @@ export const nav = [
   { href: "#ml-projects", label: "ML Projects" },
   { href: "#dashboards", label: "Dashboards" },
   { href: "#projects", label: "Projects" },
+  { href: "#certificates", label: "Certificates" },
   { href: "#contact", label: "Contact" },
 ];
 

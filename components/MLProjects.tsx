@@ -31,8 +31,9 @@ export default function MLProjects() {
     <Section
       id="ml-projects"
       title="Projects"
-      index={8}
+      index={7}
       accent="brand"
+      tint
       intro="Data science, machine learning, and simulation projects built end to end — all published on GitHub."
     >
       <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-3">

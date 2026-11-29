@@ -25,7 +25,6 @@ export default function Home() {
         <Stats />
         <About />
         <Education />
-        <Credentials />
         <Research />
         <OngoingResearch />
         <Experience />
@@ -33,6 +32,7 @@ export default function Home() {
         <MLProjects />
         <Dashboards />
         <Projects />
+        <Credentials />
         <Contact />
       </main>
       <Footer />
