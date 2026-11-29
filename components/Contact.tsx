@@ -20,7 +20,7 @@ const actions = [
 
 export default function Contact() {
   return (
-    <Section id="contact" title="Contact" index={10} accent="brand">
+    <Section id="contact" title="Contact" index={11} accent="brand" tint>
       <div className="grid gap-8 md:grid-cols-[1.2fr_1fr]">
         <Reveal>
           <h3 className="font-display text-[22px] font-extrabold leading-snug tracking-tight text-ink md:text-[26px]">

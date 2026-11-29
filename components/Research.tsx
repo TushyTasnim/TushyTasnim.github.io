@@ -7,9 +7,8 @@ export default function Research() {
     <Section
       id="research"
       title="Research & Publications"
-      index={3}
+      index={4}
       accent="amber"
-      tint
     >
       <div className="grid gap-4">
         {publications.map((pub, i) => (

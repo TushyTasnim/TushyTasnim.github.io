@@ -94,8 +94,9 @@ export default function OngoingResearch() {
     <Section
       id="ongoing-research"
       title="Ongoing & Submitted Research"
-      index={4}
+      index={5}
       accent="brand"
+      tint
     >
       <div className="space-y-12">
         {groups.map((status) => {

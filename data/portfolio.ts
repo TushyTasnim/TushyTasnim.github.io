@@ -51,7 +51,7 @@ export const education: TimelineItem[] = [
     title: "BSc in Industrial & Production Engineering",
     org: "Shahjalal University of Science and Technology, Bangladesh",
     date: "CGPA: 3.68 / 4.00",
-    meta: ["Merit Position: 5th out of 71", "IELTS: 6.5 (L 7.0 · R 6.5 · W 6.5 · S 6.5)"],
+    meta: ["Merit Position: 5th out of 71"],
     current: true,
   },
   {
@@ -59,6 +59,37 @@ export const education: TimelineItem[] = [
     title: "Prospective MS / PhD Student",
     org: "Industrial Engineering — Supply Chain Analytics, Smart Manufacturing, Sustainable Operations",
     date: "Seeking Fall admission opportunities",
+  },
+];
+
+export type Credential = {
+  title: string;
+  issuer?: string;
+  date?: string;
+  /** Headline result, e.g. an overall test band. */
+  score?: string;
+  /** Sub-scores, shown as chips under the score. */
+  breakdown?: string[];
+  /** Scan of the certificate, when there is one. */
+  certUrl?: string;
+};
+
+export const credentials: Credential[] = [
+  {
+    title: "IELTS",
+    score: "6.5 overall",
+    breakdown: [
+      "Listening 7.0",
+      "Reading 6.5",
+      "Writing 6.5",
+      "Speaking 6.5",
+    ],
+  },
+  {
+    title: "Aspire Leaders Program",
+    issuer: "Aspire Institute",
+    date: "Apr 2026",
+    certUrl: "/images/certificates/aspire-leaders.png",
   },
 ];
 
@@ -291,6 +322,7 @@ export const skills: SkillGroup[] = [
 export const nav = [
   { href: "#about", label: "About" },
   { href: "#education", label: "Education" },
+  { href: "#certificates", label: "Certificates" },
   { href: "#research", label: "Research" },
   { href: "#ongoing-research", label: "Ongoing" },
   { href: "#experience", label: "Experience" },

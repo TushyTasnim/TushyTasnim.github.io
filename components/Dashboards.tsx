@@ -7,8 +7,9 @@ export default function Dashboards() {
     <Section
       id="dashboards"
       title="Dashboards"
-      index={8}
+      index={9}
       accent="teal"
+      tint
       intro="Business-intelligence dashboards that turn operational data into decision-ready visuals."
     >
       <div className="grid gap-5 md:grid-cols-2 lg:grid-cols-3">

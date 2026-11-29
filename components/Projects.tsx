@@ -5,7 +5,7 @@ import { projects } from "@/data/portfolio";
 
 export default function Projects() {
   return (
-    <Section id="projects" title="Academic Projects" index={9} accent="amber" tint>
+    <Section id="projects" title="Academic Projects" index={10} accent="amber">
       <div className="grid gap-5 md:grid-cols-2">
         {projects.map((project, i) => (
           <Reveal as="article" key={project.title} delay={i * 90}>

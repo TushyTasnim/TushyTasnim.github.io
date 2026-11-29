@@ -58,7 +58,7 @@ const skillIcons: Record<string, LucideIcon> = {
 
 export default function Skills() {
   return (
-    <Section id="skills" title="Technical Skills" index={6} accent="amber">
+    <Section id="skills" title="Technical Skills" index={7} accent="amber" tint>
       <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
         {skills.map((group, i) => (
           <Reveal

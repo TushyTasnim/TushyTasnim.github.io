@@ -6,6 +6,7 @@ import About from "@/components/About";
 import Research from "@/components/Research";
 import OngoingResearch from "@/components/OngoingResearch";
 import Education from "@/components/Education";
+import Credentials from "@/components/Credentials";
 import Experience from "@/components/Experience";
 import Skills from "@/components/Skills";
 import MLProjects from "@/components/MLProjects";
@@ -24,6 +25,7 @@ export default function Home() {
         <Stats />
         <About />
         <Education />
+        <Credentials />
         <Research />
         <OngoingResearch />
         <Experience />

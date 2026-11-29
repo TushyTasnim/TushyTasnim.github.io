@@ -34,18 +34,18 @@ export default function Nav() {
       <div className="mx-auto flex max-w-5xl items-center justify-between gap-4 px-6 py-3.5 md:px-10">
         <a
           href="#hero"
-          className="font-display text-[17px] font-extrabold tracking-tight text-ink"
+          className="flex-none whitespace-nowrap font-display text-[17px] font-extrabold tracking-tight text-ink"
         >
           {profile.name}
           <span className="text-brand">.</span>
         </a>
 
-        <nav className="hidden flex-wrap items-center justify-end gap-x-1 gap-y-1 lg:flex">
+        <nav className="hidden flex-wrap items-center justify-end gap-x-0.5 gap-y-1 lg:flex">
           {nav.map((item) => (
             <a
               key={item.href}
               href={item.href}
-              className={`whitespace-nowrap rounded-lg px-2.5 py-1.5 text-[12.5px] font-semibold transition-colors duration-200 ${
+              className={`whitespace-nowrap rounded-lg px-2 py-1.5 text-[12px] font-semibold transition-colors duration-200 ${
                 active === item.href
                   ? "bg-brandSoft text-brand"
                   : "text-muted hover:bg-deep hover:text-ink"

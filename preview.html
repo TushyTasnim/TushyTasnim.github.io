@@ -59,10 +59,10 @@
   /* nav */
   header{position:sticky;top:0;z-index:50;border-bottom:1px solid var(--line);background:rgba(255,255,255,.85);backdrop-filter:blur(16px)}
   header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:14px;padding-bottom:14px}
-  .brand{font-family:"Plus Jakarta Sans",sans-serif;font-weight:800;font-size:17px;letter-spacing:-.02em}
+  .brand{font-family:"Plus Jakarta Sans",sans-serif;font-weight:800;font-size:17px;letter-spacing:-.02em;white-space:nowrap;flex:none}
   .brand span{color:var(--brand)}
-  .links{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:2px}
-  .links a{padding:6px 10px;border-radius:8px;font-size:12.5px;font-weight:600;color:var(--muted);white-space:nowrap;transition:background .2s,color .2s}
+  .links{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:1px}
+  .links a{padding:6px 8px;border-radius:8px;font-size:12px;font-weight:600;color:var(--muted);white-space:nowrap;transition:background .2s,color .2s}
   .links a:hover{background:var(--deep);color:var(--ink)}
   .links a.active{background:var(--brandSoft);color:var(--brand)}
   @media(max-width:980px){.links{display:none}}
@@ -252,6 +252,15 @@
   .actions a span{transition:transform .2s}
   .actions a:hover span{transform:translateX(4px)}
 
+  /* standardized tests & certificates */
+  .credgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+  @media(max-width:640px){.credgrid{grid-template-columns:1fr}}
+  .credcard{display:flex;flex-direction:column;padding:20px}
+  .credcard .cdate{margin:0;font-family:"JetBrains Mono",monospace;font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:.14em;color:var(--faint)}
+  .credcard h3{margin-top:8px;font-size:16px;font-weight:800;line-height:1.35}
+  .credcard .cissuer{margin:6px 0 0;font-size:13px;font-weight:600;color:var(--muted)}
+  .credcard .score{margin:12px 0 0;font-family:"Plus Jakarta Sans",sans-serif;font-size:22px;font-weight:800;letter-spacing:-.02em;color:var(--brand)}
+  .credcard .certlink{margin-top:auto;padding-top:16px;width:fit-content;font-size:13px;font-weight:700;color:var(--brand)}
   footer{border-top:1px solid var(--line);background:var(--panel)}
   footer .wrap{display:flex;justify-content:space-between;padding:32px 24px;font-size:12.5px;color:var(--faint)}
   footer .wrap strong{color:var(--ink)}
@@ -267,6 +276,7 @@
       <nav class="links">
         <a href="#about">About</a>
         <a href="#education">Education</a>
+        <a href="#certificates">Certificates</a>
         <a href="#research">Research</a>
         <a href="#ongoing-research">Ongoing</a>
         <a href="#experience">Experience</a>
@@ -344,7 +354,7 @@
 <h3>BSc in Industrial &amp; Production Engineering</h3>
 <p class="org">Shahjalal University of Science and Technology, Bangladesh</p>
 <p class="date">CGPA: 3.68 / 4.00</p>
-<ul class="meta"><li>Merit Position: 5th out of 71</li><li>IELTS: 6.5 (L 7.0 · R 6.5 · W 6.5 · S 6.5)</li></ul>
+<ul class="meta"><li>Merit Position: 5th out of 71</li></ul>
 </li>
 <li class="reveal">
 <span class="dot"></span>
@@ -356,12 +366,35 @@
 </ol></div>
 </div>
 </section>
-<section id="research" class="sec sec-amber tint">
+<section id="certificates" class="sec sec-brand tint">
 <div class="sec-rule"></div>
 <div class="ambient-glow glow-a"></div><div class="ambient-glow slow glow-b"></div>
 <div class="wrap">
 <div class="sec-head reveal">
 <div class="sec-eyebrow"><span class="mono num">03</span><span class="tick"></span></div>
+<h2>Standardized Tests &amp; Certificates</h2>
+</div>
+<div class="credgrid">
+<article class="card credcard reveal">
+<h3>IELTS</h3>
+<p class="score">6.5 overall</p>
+<div class="chips"><span class="chip-tool b-brand">Listening 7.0</span><span class="chip-tool b-brand">Reading 6.5</span><span class="chip-tool b-brand">Writing 6.5</span><span class="chip-tool b-brand">Speaking 6.5</span></div>
+</article>
+<article class="card credcard reveal">
+<p class="cdate">Apr 2026</p>
+<h3>Aspire Leaders Program</h3>
+<p class="cissuer">Aspire Institute</p>
+<a class="certlink link-underline" href="public/images/certificates/aspire-leaders.png" target="_blank" rel="noreferrer">View certificate &#8594;</a>
+</article>
+</div>
+</div>
+</section>
+<section id="research" class="sec sec-amber">
+<div class="sec-rule"></div>
+<div class="ambient-glow glow-a"></div><div class="ambient-glow slow glow-b"></div>
+<div class="wrap">
+<div class="sec-head reveal">
+<div class="sec-eyebrow"><span class="mono num">04</span><span class="tick"></span></div>
 <h2>Research &amp; Publications</h2>
 </div>
 <div class="stack">
@@ -386,12 +419,12 @@
 </div>
 </div>
 </section>
-<section id="ongoing-research" class="sec sec-brand">
+<section id="ongoing-research" class="sec sec-brand tint">
 <div class="sec-rule"></div>
 <div class="ambient-glow glow-a"></div><div class="ambient-glow slow glow-b"></div>
 <div class="wrap">
 <div class="sec-head reveal">
-<div class="sec-eyebrow"><span class="mono num">04</span><span class="tick"></span></div>
+<div class="sec-eyebrow"><span class="mono num">05</span><span class="tick"></span></div>
 <h2>Ongoing &amp; Submitted Research</h2>
 </div>
 <div style="margin-bottom:48px">
@@ -453,12 +486,12 @@
 </div></div>
 </div>
 </section>
-<section id="experience" class="sec sec-teal tint">
+<section id="experience" class="sec sec-teal">
 <div class="sec-rule"></div>
 <div class="ambient-glow glow-a"></div><div class="ambient-glow slow glow-b"></div>
 <div class="wrap">
 <div class="sec-head reveal">
-<div class="sec-eyebrow"><span class="mono num">05</span><span class="tick"></span></div>
+<div class="sec-eyebrow"><span class="mono num">06</span><span class="tick"></span></div>
 <h2>Work Experience</h2>
 </div>
 <div class="tl tl-teal"><ol>
@@ -487,12 +520,12 @@
 </ol></div>
 </div>
 </section>
-<section id="skills" class="sec sec-amber">
+<section id="skills" class="sec sec-amber tint">
 <div class="sec-rule"></div>
 <div class="ambient-glow glow-a"></div><div class="ambient-glow slow glow-b"></div>
 <div class="wrap">
 <div class="sec-head reveal">
-<div class="sec-eyebrow"><span class="mono num">06</span><span class="tick"></span></div>
+<div class="sec-eyebrow"><span class="mono num">07</span><span class="tick"></span></div>
 <h2>Technical Skills</h2>
 </div>
 <div class="grid3">
@@ -506,12 +539,12 @@
 </div>
 </div>
 </section>
-<section id="ml-projects" class="sec sec-brand tint">
+<section id="ml-projects" class="sec sec-brand">
 <div class="sec-rule"></div>
 <div class="ambient-glow glow-a"></div><div class="ambient-glow slow glow-b"></div>
 <div class="wrap">
 <div class="sec-head reveal">
-<div class="sec-eyebrow"><span class="mono num">07</span><span class="tick"></span></div>
+<div class="sec-eyebrow"><span class="mono num">08</span><span class="tick"></span></div>
 <h2>Projects</h2>
 <p class="sec-intro">Data science, machine learning, and simulation projects built end to end — all published on GitHub.</p>
 </div>
@@ -609,12 +642,12 @@
 </div>
 </div>
 </section>
-<section id="dashboards" class="sec sec-teal">
+<section id="dashboards" class="sec sec-teal tint">
 <div class="sec-rule"></div>
 <div class="ambient-glow glow-a"></div><div class="ambient-glow slow glow-b"></div>
 <div class="wrap">
 <div class="sec-head reveal">
-<div class="sec-eyebrow"><span class="mono num">08</span><span class="tick"></span></div>
+<div class="sec-eyebrow"><span class="mono num">09</span><span class="tick"></span></div>
 <h2>Dashboards</h2>
 <p class="sec-intro">Business-intelligence dashboards that turn operational data into decision-ready visuals.</p>
 </div>
@@ -659,12 +692,12 @@
 </div>
 </div>
 </section>
-<section id="projects" class="sec sec-amber tint">
+<section id="projects" class="sec sec-amber">
 <div class="sec-rule"></div>
 <div class="ambient-glow glow-a"></div><div class="ambient-glow slow glow-b"></div>
 <div class="wrap">
 <div class="sec-head reveal">
-<div class="sec-eyebrow"><span class="mono num">09</span><span class="tick"></span></div>
+<div class="sec-eyebrow"><span class="mono num">10</span><span class="tick"></span></div>
 <h2>Academic Projects</h2>
 </div>
 <div class="grid2">
@@ -685,12 +718,12 @@
 </div>
 </div>
 </section>
-<section id="contact" class="sec sec-brand">
+<section id="contact" class="sec sec-brand tint">
 <div class="sec-rule"></div>
 <div class="ambient-glow glow-a"></div><div class="ambient-glow slow glow-b"></div>
 <div class="wrap">
 <div class="sec-head reveal">
-<div class="sec-eyebrow"><span class="mono num">10</span><span class="tick"></span></div>
+<div class="sec-eyebrow"><span class="mono num">11</span><span class="tick"></span></div>
 <h2>Contact</h2>
 </div>
 <div class="contact-grid">
