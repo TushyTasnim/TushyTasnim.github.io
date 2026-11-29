@@ -70,10 +70,8 @@ export type Credential = {
   score?: string;
   /** Sub-scores, shown as chips under the score. */
   breakdown?: string[];
-  /** Scan of the certificate or score report, when there is one. */
+  /** Scan of the certificate, when there is one. */
   certUrl?: string;
-  /** Link text for certUrl. Defaults to "View certificate". */
-  certLabel?: string;
 };
 
 export const credentials: Credential[] = [
@@ -87,8 +85,6 @@ export const credentials: Credential[] = [
       "Writing 6.5",
       "Speaking 6.5",
     ],
-    certUrl: "https://drive.google.com/file/d/1NP7eooC33msFiPpY6FWEebbGN0AxC8W5/view?usp=sharing",
-    certLabel: "View score report",
   },
   {
     title: "Aspire Leaders Program",
