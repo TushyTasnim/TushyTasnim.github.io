@@ -57,7 +57,7 @@ export default function Credentials() {
                 rel="noreferrer"
                 className="link-underline mt-auto inline-flex w-fit items-center gap-1.5 pt-4 text-[13px] font-bold text-brand"
               >
-                View certificate
+                {item.certLabel ?? "View certificate"}
                 <span aria-hidden className="transition-transform group-hover:translate-x-0.5">
                   &#8594;
                 </span>
