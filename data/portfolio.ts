@@ -51,7 +51,7 @@ export const education: TimelineItem[] = [
     title: "BSc in Industrial & Production Engineering",
     org: "Shahjalal University of Science and Technology, Bangladesh",
     date: "CGPA: 3.68 / 4.00",
-    meta: ["Merit Position: 5th out of 71", "IELTS: 7.0"],
+    meta: ["Merit Position: 5th out of 71", "IELTS: 6.5 (L 7.0 · R 6.5 · W 6.5 · S 6.5)"],
     current: true,
   },
   {
