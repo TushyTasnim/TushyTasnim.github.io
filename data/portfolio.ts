@@ -206,6 +206,26 @@ export const ongoingResearch: OngoingResearchItem[] = [
     ],
   },
   {
+    status: "Submitted",
+    title:
+      "Simulation-Based Design Optimization of Additively Manufactured Lattice Structures for Enhanced Phase Change Thermal Energy Storage",
+    authors: "Rifat Faruk Zitu, Tushy Tasnim, Md. Maksudul Haque, MD Golam Mahmud",
+    summary:
+      "Compares gyroid and octet-truss lattices for paraffin phase change thermal storage at matched relative density, using a voxel-based conduction model of effective conductivity and melting. The gyroid is 26–54% more conductive and melts 10–31% faster; raising metal density cuts stored energy by up to 26%, and surrogate-assisted density grading along the heat path trims melting time by a further 5–8%.",
+    tools: [
+      "Python",
+      "scikit-learn",
+      "Voxel Finite-Volume Model",
+      "Gaussian Process Surrogate",
+      "Periodic Homogenisation",
+    ],
+    focus: [
+      "Thermal energy storage",
+      "Additive manufacturing",
+      "Surrogate optimization",
+    ],
+  },
+  {
     status: "Ongoing",
     title:
       "Bottleneck Forecasting Under a Stricter Evaluation: A Leakage-Controlled, Rolling-Origin Comparison of Statistical and Machine Learning Models",
